@@ -1,0 +1,102 @@
+[
+  {
+    "url": "https://wiki.warframe.com/robots.txt",
+    "status": 200,
+    "final_url": "https://wiki.warframe.com/robots.txt",
+    "bytes": 3819,
+    "sha256": "1d20769edfc855a278b11f5f070e5c03d74591c02d5d4e7d86480968b06114ff",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "url": "https://wiki.warframe.com/api.php?action=query&meta=siteinfo&siprop=general%7Cextensions%7Crightsinfo&format=json",
+    "status": 200,
+    "final_url": "https://wiki.warframe.com/api.php?action=query&meta=siteinfo&siprop=general%7Cextensions%7Crightsinfo&format=json",
+    "bytes": 43977,
+    "sha256": "ce80528511f4c8aecdf61f85d1584fe8c6d0eb98c1f5596810fd050170f73d03",
+    "type": "application/json; charset=utf-8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/WFCD/warframe-items/master/LICENSE",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/WFCD/warframe-items/master/LICENSE",
+    "bytes": 1064,
+    "sha256": "673c2edd935e4386a055f1a51242917a6bd9d943e0aa8eed2d71accd24095b38",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/Primary.json",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/Primary.json",
+    "bytes": 447838,
+    "sha256": "d31b5a542ef06708d4292fda942fe3c6b0b40342e05377da589f12a448e96243",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/Mods.json",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/Mods.json",
+    "bytes": 5769166,
+    "sha256": "e152a3b674a640d225962748be8b238b52d3ea3b5e4b910c86cccedc92bc0d5a",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/Arcanes.json",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/WFCD/warframe-items/master/data/json/Arcanes.json",
+    "bytes": 292979,
+    "sha256": "850a68a1ed0da9507b58270b4115bb86b50819883d07843738e49a9136d3acd4",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/WFCD/warframe-patchlogs/master/README.md",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/WFCD/warframe-patchlogs/master/README.md",
+    "bytes": 3056,
+    "sha256": "aa197765f7672fef9076892cc49d2b0a6b61fde0a73355418a537fb64ba47e96",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/WFCD/warframe-patchlogs/master/index.js",
+    "status": 200,
+    "final_url": "https://raw.githubusercontent.com/WFCD/warframe-patchlogs/master/index.js",
+    "bytes": 3294,
+    "sha256": "906f2750fbfccd53e53a40ba296d53ad57a1184317b0ff91c6e2f42c312ddb96",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "url": "https://www.warframe.com/robots.txt",
+    "status": 200,
+    "final_url": "https://www.warframe.com/robots.txt",
+    "bytes": 141,
+    "sha256": "01964a86a2af6100e2c2baf26b9812e0d1930855fffe5319f2140b950563255d",
+    "type": "text/plain; charset=utf-8"
+  },
+  {
+    "url": "https://www.warframe.com/updates",
+    "status": 200,
+    "final_url": "https://www.warframe.com/en/patch-notes",
+    "bytes": 86906,
+    "sha256": "cc5d4c002d7d0a0b199f937cdc9cb801124c95bebd82a7f5ea75b4afe9e6a659",
+    "type": "text/html; charset=utf-8"
+  },
+  {
+    "url": "https://www.warframe.com/droptables",
+    "status": 200,
+    "final_url": "https://warframe-web-assets.nyc3.cdn.digitaloceanspaces.com/uploads/cms/hnfvc0o3jnfvc873njb03enrf56.html",
+    "bytes": 4484205,
+    "sha256": "c31c421954adbd46ec962d40f71d7e7360df3248bd43ce8885d89b7375ddd3d9",
+    "type": "text/html"
+  },
+  {
+    "url": "https://origin.warframe.com/robots.txt",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "url": "https://origin.warframe.com/PublicExport/index_en.txt.lzma",
+    "status": 200,
+    "final_url": "https://origin.warframe.com/PublicExport/index_en.txt.lzma",
+    "bytes": 496,
+    "sha256": "4a6e4acee99be6d04ca8a64e921ca74644c45141490d0b9f03b8688f5a6ae490",
+    "type": "text/plain"
+  }
+]

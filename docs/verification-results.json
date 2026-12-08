@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-08",
+  "live_import_counts": {
+    "Arcanes": 172,
+    "Mods": 1809,
+    "Primary": 197
+  },
+  "native_second_sync": {
+    "id": 2,
+    "started_at": "2026-12-08T14:54:52.068328+00:00",
+    "finished_at": "2026-12-08T14:55:08.128696+00:00",
+    "status": "partial",
+    "progress": 8,
+    "changed": 0,
+    "failed": 3,
+    "conflicts": 0
+  },
+  "source_health": [
+    {
+      "id": "official-drops",
+      "status": "blocked",
+      "message": "Robots policy unavailable; retained local data.",
+      "last_success": null
+    },
+    {
+      "id": "official-updates",
+      "status": "healthy",
+      "message": "Synchronization completed",
+      "last_success": "2026-12-08T14:55:05.529091+00:00"
+    },
+    {
+      "id": "patchlogs",
+      "status": "healthy",
+      "message": "Synchronization completed",
+      "last_success": "2026-12-08T14:54:59.268146+00:00"
+    },
+    {
+      "id": "public-export",
+      "status": "blocked",
+      "message": "Robots policy unavailable; retained local data.",
+      "last_success": null
+    },
+    {
+      "id": "wfcd-arcanes",
+      "status": "healthy",
+      "message": "Synchronization completed",
+      "last_success": "2026-12-08T14:54:56.400947+00:00"
+    },
+    {
+      "id": "wfcd-mods",
+      "status": "healthy",
+      "message": "Synchronization completed",
+      "last_success": "2026-12-08T14:54:55.794766+00:00"
+    },
+    {
+      "id": "wfcd-primary",
+      "status": "healthy",
+      "message": "Synchronization completed",
+      "last_success": "2026-12-08T14:54:53.752503+00:00"
+    },
+    {
+      "id": "wiki",
+      "status": "blocked",
+      "message": "Source robots policy disallows this endpoint; retained local data.",
+      "last_success": null
+    }
+  ],
+  "pytest_passed": 27,
+  "vitest_passed": 3,
+  "playwright_passed": 2,
+  "ruff": "passed",
+  "vite_build": "passed",
+  "docker_build": "passed",
+  "docker_health": "passed",
+  "backup_integrity_check": "ok",
+  "npm_known_vulnerabilities": 0,
+  "python_runtime_known_vulnerabilities": 0,
+  "limitations": [
+    "Wiki policy blocked",
+    "Public Export and redirected drops policy unavailable",
+    "No gameplay rules verified",
+    "No container OS vulnerability scan",
+    "No remote ZimaOS deployment or verification"
+  ]
+}

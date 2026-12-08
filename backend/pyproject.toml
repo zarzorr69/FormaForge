@@ -1,0 +1,20 @@
+[project]
+name = "formaforge"
+version = "0.1.0"
+description = "The science behind the Arsenal."
+requires-python = ">=3.12,<3.15"
+dependencies = [
+    "fastapi==0.135.4",
+    "uvicorn==0.41.0",
+    "sqlalchemy==2.0.41",
+    "alembic==1.16.1",
+    "pydantic-settings==2.9.1",
+    "httpx==0.28.1",
+    "mwparserfromhell==0.7.2",
+]
+[dependency-groups]
+dev = ["pytest==8.3.5", "pytest-asyncio==0.26.0", "ruff==0.11.13"]
+[tool.pytest.ini_options]
+pythonpath = ["."]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"

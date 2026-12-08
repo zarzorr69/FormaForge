@@ -1,0 +1,33 @@
+services:
+  formaforge:
+    build: .
+    image: formaforge:0.1.0
+    ports:
+      - "${BIND_ADDRESS:-127.0.0.1}:${PORT:-7865}:7865"
+    environment:
+      FF_DATA_DIR: /data
+      FF_SYNC_INTERVAL_HOURS: ${SYNC_INTERVAL_HOURS:-6}
+      FF_AUTO_SYNC: ${AUTO_SYNC:-true}
+      FF_ADMIN_TOKEN: ${ADMIN_TOKEN:-}
+      FF_REQUEST_TIMEOUT: ${REQUEST_TIMEOUT:-30}
+      FF_REQUEST_DELAY: ${REQUEST_DELAY:-1}
+      FF_MAX_DOWNLOAD_BYTES: ${MAX_DOWNLOAD_BYTES:-20000000}
+    volumes:
+      - ${STORAGE_DIR:-formaforge-data}:/data
+    cpus: ${CPU_LIMIT:-1.0}
+    mem_limit: ${MEMORY_LIMIT:-512m}
+    pids_limit: 128
+    read_only: true
+    tmpfs:
+      - /tmp:size=32m,noexec,nosuid
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    restart: unless-stopped
+    stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+volumes:
+  formaforge-data:
